@@ -1,0 +1,7 @@
+name = "an-app-pool-calc"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-pool-calc.sorcora.com"
+custom_domain = true
